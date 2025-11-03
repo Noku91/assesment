@@ -3,7 +3,7 @@ import sqlite3
 from tabulate import tabulate
 
 # This is the filename of the database to be used
-DB_NAME = 'movies and actors.db'
+DB_NAME = 'movies_actors.db'
 
 def print_query(view_name:str):
     ''' Prints the specified view from the database in a table '''
