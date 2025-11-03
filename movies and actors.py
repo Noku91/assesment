@@ -31,6 +31,12 @@ while menu_choice != 'Z':
                         'C: All of the information of the table\n'
                         'D: the time series on multiple occasions\n'
                         'E: Where are the movies available on\n'
+                        'F: What year was the movie made in 2019\n'
+                        'G: Which actors were screen acting in action movies\n'
+                        'H: Which movies were Tom Holland in\n'
+                        'I: What movies are on netflix\n'
+                        'J: Which movies are action movies\n'
+                        'K: How long is the movie and where was it filmed\n'
                         'Z: Exit\n\nType option here: ')
   menu_choice == menu_choice
     if menu_choice == 'A':
@@ -43,3 +49,15 @@ while menu_choice != 'Z':
         print_query('Time series with multiple places')
     elif menu_choice == 'E':
         print_query('where the movies are available at')
+    elif menu_choice == 'F':
+        print_query('2019')
+    elif menu_choice == 'G':
+        print_query('321 action!!')
+    elif menu_choice == 'H':
+        print_query('tom holland')
+    elif menu_choice == 'I':
+        print_query('netflix and chill')
+    elif menu_choice == 'J':
+        print_query('action')
+    elif menu_choice == 'K':
+        print_query('what time is it')
